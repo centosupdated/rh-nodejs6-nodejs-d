@@ -7,7 +7,7 @@
 
 Name:       %{?scl_prefix}nodejs-%{npm_name}
 Version:    1.0.0
-Release:    2%{?dist}
+Release:    3%{?dist}
 Summary:    Property descriptor factory
 License:    MIT
 URL:        git://github.com/medikoo/d.git
@@ -46,6 +46,9 @@ cp -pfr auto-bind.js index.js lazy.js package.json %{buildroot}%{nodejs_sitelib}
 %doc README.md
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.0-3
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Tue Sep 20 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.0-2
 - Initial build
 
